@@ -1,4 +1,5 @@
-
+# A player wins by getting three matching symbols
+# horizontally, vertically, or diagonally.
 def print_board(board):
     for row in board:
         print(" | ".join(row))
